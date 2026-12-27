@@ -2,25 +2,25 @@
 class Ks < Formula
   desc "KeepState CLI: durable agent sessions (checkpoint, kill, wake, resume)"
   homepage "https://keepstate.ai"
-  version "0.1.58"
+  version "0.1.59"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/keepstateai/cli/releases/download/v0.1.58/ks-darwin-arm64"
-      sha256 "aabe11e1ec2c397642911853d3290e9eb1e06fb8377c3f7d5bee6a0ae004ac78"
+      url "https://github.com/keepstateai/cli/releases/download/v0.1.59/ks-darwin-arm64"
+      sha256 "4fc8f455d32cc4524d9a9cf2de5679d7ea5a3afaf711f81b6573424d70cff488"
     else
-      url "https://github.com/keepstateai/cli/releases/download/v0.1.58/ks-darwin-amd64"
-      sha256 "82c115a0a22d2e78346ca4dd6bb42c6394fba6c92b52e454e7dcaa554cb2600d"
+      url "https://github.com/keepstateai/cli/releases/download/v0.1.59/ks-darwin-amd64"
+      sha256 "d06590cf5283806d24859a3ba16f850696bca5f762f0423d927db5c6a13c7bb8"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/keepstateai/cli/releases/download/v0.1.58/ks-linux-arm64"
-      sha256 "7d502e68616a45c3ed6f8b4aa862751d7c6bc8b0dc8807ca56607ebaf792c5fb"
+      url "https://github.com/keepstateai/cli/releases/download/v0.1.59/ks-linux-arm64"
+      sha256 "bce18b3be7e747bf1d8318c7409f8deb7e8a50627f99710a3d293b70e90cbdaa"
     else
-      url "https://github.com/keepstateai/cli/releases/download/v0.1.58/ks-linux-amd64"
-      sha256 "9f4c0068d377c90a5f847770b69ad5476a028a8dd46a3bdaec6f2af5f7fc9f15"
+      url "https://github.com/keepstateai/cli/releases/download/v0.1.59/ks-linux-amd64"
+      sha256 "fa6f6f04c8e9278cca046b767cc6cb3f0e0f5f0faba86f34f9586950916e822c"
     end
   end
 
